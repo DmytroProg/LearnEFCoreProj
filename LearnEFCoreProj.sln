@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LearnEFCoreProj", "LearnEFCoreProj\LearnEFCoreProj.csproj", "{A5025A50-DC13-46E3-A7B5-A400CB23E9D6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LearnEFCoreProj.BLL", "LearnEFCoreProj.BLL\LearnEFCoreProj.BLL.csproj", "{1D9AD991-B5A0-45F4-99ED-05CEC55DECDA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LearnEFCoreProj.DAL", "LearnEFCoreProj.DAL\LearnEFCoreProj.DAL.csproj", "{83BB65B6-DF00-45D6-A385-1D5842E3D2C3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A5025A50-DC13-46E3-A7B5-A400CB23E9D6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A5025A50-DC13-46E3-A7B5-A400CB23E9D6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A5025A50-DC13-46E3-A7B5-A400CB23E9D6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A5025A50-DC13-46E3-A7B5-A400CB23E9D6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1D9AD991-B5A0-45F4-99ED-05CEC55DECDA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1D9AD991-B5A0-45F4-99ED-05CEC55DECDA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1D9AD991-B5A0-45F4-99ED-05CEC55DECDA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1D9AD991-B5A0-45F4-99ED-05CEC55DECDA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{83BB65B6-DF00-45D6-A385-1D5842E3D2C3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{83BB65B6-DF00-45D6-A385-1D5842E3D2C3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{83BB65B6-DF00-45D6-A385-1D5842E3D2C3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{83BB65B6-DF00-45D6-A385-1D5842E3D2C3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
